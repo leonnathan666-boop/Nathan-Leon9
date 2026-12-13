@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Leon Nathan Karaoke</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_editor">Biên tập</string>
+    <string name="nav_cham">Chữ Chăm</string>
+    <string name="nav_about">Thông tin</string>
+    <string name="alpha_badge">0.1.0 Alpha</string>
+    <string name="ai_firebase_notice">Chế độ mẫu cục bộ: Kích hoạt Firebase để kết nối Gemini AI trực tiếp.</string>
+    <string name="cloud_firebase_notice">Hoạt động cục bộ, không yêu cầu đăng nhập. Dữ liệu dự án được lưu an toàn trên thiết bị.</string>
+</resources>

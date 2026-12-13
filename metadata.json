@@ -1,0 +1,6 @@
+{
+  "name": "Leon Nathan Karaoke",
+  "description": "AI-powered Karaoke studio and multi-layer timeline editor supporting Cham and Vietnamese lyrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
